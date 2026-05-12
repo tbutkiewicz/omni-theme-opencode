@@ -1,0 +1,223 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "defs": {
+    "background":    "#191622",
+    "currentLine":   "#44475A",
+    "selection":     "#41414D",
+    "foreground":    "#E1E1E6",
+    "comment":       "#483C67",
+    "purple":        "#988BC7",
+    "green":         "#67E480",
+    "orange":        "#E89E64",
+    "pink":          "#FF79C6",
+    "cyan":          "#78D1E1",
+    "red":           "#E96379",
+    "yellow":        "#E7DE79",
+    "darker":        "#13111B",
+    "darkest":       "#15121E",
+    "mid":           "#201B2D",
+    "muted":         "#5A4B81"
+  },
+  "theme": {
+    "primary": {
+      "dark": "pink",
+      "light": "pink"
+    },
+    "secondary": {
+      "dark": "purple",
+      "light": "purple"
+    },
+    "accent": {
+      "dark": "cyan",
+      "light": "cyan"
+    },
+    "error": {
+      "dark": "red",
+      "light": "red"
+    },
+    "warning": {
+      "dark": "orange",
+      "light": "orange"
+    },
+    "success": {
+      "dark": "green",
+      "light": "green"
+    },
+    "info": {
+      "dark": "cyan",
+      "light": "cyan"
+    },
+    "text": {
+      "dark": "foreground",
+      "light": "foreground"
+    },
+    "textMuted": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "background": {
+      "dark": "background",
+      "light": "background"
+    },
+    "backgroundPanel": {
+      "dark": "mid",
+      "light": "mid"
+    },
+    "backgroundElement": {
+      "dark": "selection",
+      "light": "selection"
+    },
+    "border": {
+      "dark": "darkest",
+      "light": "darkest"
+    },
+    "borderActive": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "borderSubtle": {
+      "dark": "darkest",
+      "light": "darkest"
+    },
+    "diffAdded": {
+      "dark": "green",
+      "light": "green"
+    },
+    "diffRemoved": {
+      "dark": "red",
+      "light": "red"
+    },
+    "diffContext": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "diffHunkHeader": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "diffHighlightAdded": {
+      "dark": "green",
+      "light": "green"
+    },
+    "diffHighlightRemoved": {
+      "dark": "red",
+      "light": "red"
+    },
+    "diffAddedBg": {
+      "dark": "#67E48020",
+      "light": "#67E48020"
+    },
+    "diffRemovedBg": {
+      "dark": "#E9637950",
+      "light": "#E9637950"
+    },
+    "diffContextBg": {
+      "dark": "background",
+      "light": "background"
+    },
+    "diffLineNumber": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "diffAddedLineNumberBg": {
+      "dark": "#67E48020",
+      "light": "#67E48020"
+    },
+    "diffRemovedLineNumberBg": {
+      "dark": "#E9637950",
+      "light": "#E9637950"
+    },
+    "markdownText": {
+      "dark": "foreground",
+      "light": "foreground"
+    },
+    "markdownHeading": {
+      "dark": "cyan",
+      "light": "cyan"
+    },
+    "markdownLink": {
+      "dark": "purple",
+      "light": "purple"
+    },
+    "markdownLinkText": {
+      "dark": "pink",
+      "light": "pink"
+    },
+    "markdownCode": {
+      "dark": "green",
+      "light": "green"
+    },
+    "markdownBlockQuote": {
+      "dark": "yellow",
+      "light": "yellow"
+    },
+    "markdownEmph": {
+      "dark": "yellow",
+      "light": "yellow"
+    },
+    "markdownStrong": {
+      "dark": "orange",
+      "light": "orange"
+    },
+    "markdownHorizontalRule": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "markdownListItem": {
+      "dark": "foreground",
+      "light": "foreground"
+    },
+    "markdownListEnumeration": {
+      "dark": "pink",
+      "light": "pink"
+    },
+    "markdownImage": {
+      "dark": "purple",
+      "light": "purple"
+    },
+    "markdownImageText": {
+      "dark": "pink",
+      "light": "pink"
+    },
+    "markdownCodeBlock": {
+      "dark": "foreground",
+      "light": "foreground"
+    },
+    "syntaxComment": {
+      "dark": "comment",
+      "light": "comment"
+    },
+    "syntaxKeyword": {
+      "dark": "pink",
+      "light": "pink"
+    },
+    "syntaxFunction": {
+      "dark": "green",
+      "light": "green"
+    },
+    "syntaxVariable": {
+      "dark": "foreground",
+      "light": "foreground"
+    },
+    "syntaxString": {
+      "dark": "yellow",
+      "light": "yellow"
+    },
+    "syntaxNumber": {
+      "dark": "cyan",
+      "light": "cyan"
+    },
+    "syntaxType": {
+      "dark": "purple",
+      "light": "purple"
+    },
+    "syntaxOperator": {
+      "dark": "pink",
+      "light": "pink"
+    },
+    "syntaxPunctuation": {
+      "dark": "foreground",
+      "light": "foreground"
+    }
+  }
+}
